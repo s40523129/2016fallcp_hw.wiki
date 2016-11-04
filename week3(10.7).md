@@ -1,11 +1,15 @@
-Kmolab(虎尾科大MDE)課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
+mkdir-->建立目錄
 
-ShareX 使用
+cd-->切換目錄
 
-虎尾科大機械設計工程Vimeo
+git clone-->把複製的網址copy下來
 
-zoomit
+git branch-->確認分支位置
 
-http://8888.kmol.info (LOGIN)
+.gitconfig-->綁定身分
 
-建立2016fallcp_hw倉儲 w3_1.py print("test")
+git add -A-->允許所有增加的資料
+
+git commit -m "message"-->提交更改的資料
+
+git push origin gh-pages-->推回原本的gh-pages分支
